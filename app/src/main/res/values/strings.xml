@@ -1,0 +1,3 @@
+<resources>
+    <string name="wa_access_desc">Cortex bu izinle üç iş yapar: (1) sesli komutla hazırladığı WhatsApp mesajında Gönder düğmesine basar, (2) sesli komutla istediğin Bluetooth, Wi-Fi, mobil veri gibi ayarlar için hızlı ayarlar panelindeki düğmeye dokunur, (3) \"kilitle\" dediğinde ekranı kilitler. Yalnızca sen komut verdikten sonraki birkaç saniye çalışır.</string>
+</resources>
